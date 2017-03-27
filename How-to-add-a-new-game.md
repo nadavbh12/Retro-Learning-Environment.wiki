@@ -9,7 +9,7 @@ In order to add a game, you must complete the following steps:
 
   Keep in mind that you may run the shared_library_interface_example to test the new game.
 	
-# Create a RomSettings class#
+# Create a RomSettings class #
  1. Under Retro-Learning-Environment/src/games/supported/ create two files <rom_name>.hpp, <rom_name>.cpp.
 
  2. The new class should subclass its matching console (``AtariSettings`` or ``SnesSettings`` or ``GenesisSettings``). 
